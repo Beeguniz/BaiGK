@@ -1,0 +1,12 @@
+Timestamp: 2026-04-24 13:43:55
+Word: river
+Status: LOST
+Time taken: 14.23 seconds
+Remaining attempts: 0
+--------------------------------------------------
+Timestamp: 2026-04-24 13:46:09
+Word: python
+Status: WON
+Time taken: 86.0 seconds
+Remaining attempts: 5
+--------------------------------------------------
